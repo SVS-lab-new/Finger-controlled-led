@@ -39,4 +39,4 @@ I want to experiment with more hand gestures, improve the detection, and build m
 **Built by SVS**
 ## Project Gallery
 
-![My Arduino Project](IMG_E2354.JPG)
+![My Arduino Project](images/IMG_E2354.JPG)
